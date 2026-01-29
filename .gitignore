@@ -1,0 +1,13 @@
+# Bỏ qua file rác của Python
+__pycache__/
+*.pyc
+
+# Bỏ qua Database (Vì mỗi máy nên tự tạo mới)
+history.db
+
+# Bỏ qua file cấu hình của VSCode (Của riêng bạn)
+.vscode/
+
+# Bỏ qua thư mục môi trường ảo (nếu có)
+venv/
+env/
